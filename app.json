@@ -1,0 +1,7 @@
+{
+  "name": "LifeLineNavigator",
+  "displayName": "LifeLineNavigator",
+  "expo": {
+    "icon": "./assets/icon.png"
+  }
+}
